@@ -13,3 +13,4 @@ Si vous n'avez pas créé de compte, vous pouvez ignorer cet email.
 Cordialement,
 {{ config('app.name') }}
 
+

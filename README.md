@@ -163,8 +163,8 @@ Crée un nouveau compte utilisateur.
 **Body :**
 ```json
 {
-  "name": "John Doe",
-  "email": "john@example.com",
+  "name": "Garry KABEYA",
+  "email": "garry@example.com",
   "password": "password123",
   "password_confirmation": "password123"
 }
@@ -179,8 +179,8 @@ Crée un nouveau compte utilisateur.
     "user": {
       "id": 1,
       "uuid": "c9135b3c-3d95-44b0-ad6e-376afc66fa90",
-      "name": "John Doe",
-      "email": "john@example.com",
+      "name": "Garry KABEYA",
+      "email": "garry@example.com",
       "email_verified_at": null,
       "created_at": "2024-12-19T18:00:00.000000Z",
       "updated_at": "2024-12-19T18:00:00.000000Z"
@@ -222,8 +222,8 @@ Authentifie un utilisateur et retourne un token.
     "user": {
       "id": 1,
       "uuid": "c9135b3c-3d95-44b0-ad6e-376afc66fa90",
-      "name": "John Doe",
-      "email": "john@example.com",
+      "name": "Garry KABEYA",
+      "email": "garry@example.com",
       "email_verified_at": "2024-12-19T18:05:00.000000Z",
       "created_at": "2024-12-19T18:00:00.000000Z",
       "updated_at": "2024-12-19T18:00:00.000000Z"
@@ -307,7 +307,7 @@ Réinitialise le mot de passe avec le token reçu par email.
 ```json
 {
   "token": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-  "email": "john@example.com",
+  "email": "garry@example.com",
   "password": "newpassword123",
   "password_confirmation": "newpassword123"
 }
@@ -398,8 +398,8 @@ Authorization: Bearer {token}
   "data": {
     "user": {
       "id": 1,
-      "name": "John Doe",
-      "email": "john@example.com",
+      "name": "Garry KABEYA",
+      "email": "garry@example.com",
       "email_verified_at": "2024-12-19T18:05:00.000000Z",
       "created_at": "2024-12-19T18:00:00.000000Z",
       "updated_at": "2024-12-19T18:00:00.000000Z"
@@ -433,8 +433,8 @@ Authorization: Bearer {token}
     "user": {
       "id": 1,
       "uuid": "c9135b3c-3d95-44b0-ad6e-376afc66fa90",
-      "name": "John Doe",
-      "email": "john@example.com",
+      "name": "Garry KABEYA",
+      "email": "garry@example.com",
       "email_verified_at": "2024-12-19T18:05:00.000000Z",
       "created_at": "2024-12-19T18:00:00.000000Z",
       "updated_at": "2024-12-19T18:30:00.000000Z"
@@ -462,8 +462,8 @@ Authorization: Bearer {token}
 **Body :**
 ```json
 {
-  "name": "Jane Doe",
-  "email": "jane@example.com"
+  "name": "Garry KABEYA",
+  "email": "garry@example.com"
 }
 ```
 
@@ -475,8 +475,8 @@ Authorization: Bearer {token}
   "data": {
     "user": {
       "id": 1,
-      "name": "Jane Doe",
-      "email": "jane@example.com",
+      "name": "Garry KABEYA",
+      "email": "garry@example.com",
       "email_verified_at": "2024-12-19T18:05:00.000000Z",
       "created_at": "2024-12-19T18:00:00.000000Z",
       "updated_at": "2024-12-19T18:30:00.000000Z"
@@ -544,7 +544,7 @@ php artisan test --coverage
 
 ### Mesures de sécurité implémentées
 
-1. **Hash des mots de passe** : Utilisation de bcrypt
+1. **Hash des mots de passe** : Utilisation de Hash::make()
 2. **Rate Limiting** : Protection contre les attaques par force brute
 3. **Tokens sécurisés** : Génération sécurisée avec Sanctum
 4. **Validation stricte** : Validation côté serveur de toutes les entrées
@@ -577,8 +577,8 @@ php artisan test --coverage
 curl -X POST http://localhost:8000/api/v1/auth/register \
   -H "Content-Type: application/json" \
   -d '{
-    "name": "John Doe",
-    "email": "john@example.com",
+    "name": "Garry KABEYA",
+    "email": "garry@example.com",
     "password": "password123",
     "password_confirmation": "password123"
   }'
@@ -589,7 +589,7 @@ curl -X POST http://localhost:8000/api/v1/auth/register \
 curl -X POST http://localhost:8000/api/v1/auth/login \
   -H "Content-Type: application/json" \
   -d '{
-    "email": "john@example.com",
+    "email": "garry@example.com",
     "password": "password123"
   }'
 ```
@@ -621,5 +621,3 @@ Ce projet est open-source sous la licence MIT.
 Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request.
 
 ---
-
-**Développé avec ❤️ en utilisant Laravel**
